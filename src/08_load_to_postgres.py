@@ -5,9 +5,9 @@ from sqlalchemy.engine import URL
 from getpass import getpass
 
 # 1. Database details
-DB_USER = "postgres"
-DB_HOST = "localhost"
-DB_PORT = 5433
+DB_USER = ""
+DB_HOST = ""
+DB_PORT = 
 DB_NAME = "ecommerce_dw"
 
 DB_PASSWORD = getpass("Enter PostgreSQL password: ")

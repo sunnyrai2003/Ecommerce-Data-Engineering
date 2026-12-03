@@ -24,10 +24,10 @@ print("✅ Spark Session started!")
 # 2. POSTGRESQL CONNECTION
 # ---------------------------------------------------------
 
-jdbc_url = "jdbc:postgresql://localhost:5432/ecommerce_dw"
+jdbc_url = "jdbc:postgresql://localhost:5433/ecommerce_dw"
 
 properties = {
-    "user": "hareshdhasade",
+    "user": "postgres",
     "password": "",
     "driver": "org.postgresql.Driver"
 }
@@ -159,4 +159,4 @@ print("Location: data/pyspark_sales")
 
 spark.stop()
 
-print("✅ Spark Session stopped!")
+print("✅ Spark Session stopped!")  
